@@ -1,4 +1,4 @@
-﻿import {createRoot} from 'react-dom/client'
+import {createRoot} from 'react-dom/client'
 import {useState,useEffect,useRef} from 'react'
 import {BrowserRouter,Link,Route,Routes,useLocation} from 'react-router-dom'
 import {ChevronDown,PhoneCall,Search,Menu,X,ArrowRight,ArrowUp} from 'lucide-react'
@@ -9,7 +9,7 @@ import {useEscape,Demo,More,Page} from './ui'
 import {Home,Explorer,Specialities,Detail,Directory,Profile} from './Home'
 import {Booking,Portal,Contact,Appointments} from './Forms'
 import {About,Technology,Service,Gallery,Library,Careers,Packages} from './Pages'
-import '@fontsource-variable/space-grotesk/latin.css'
+import '@fontsource-variable/space-grotesk/index.css'
 import './style.css'
 function Brand(){return <Link to="/" className="brand"><img src="/mark.svg" alt=""/><span>Sri Rajalaksmi<small>Hospital</small></span></Link>}
 function Intro(){
